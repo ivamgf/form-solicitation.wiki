@@ -5,7 +5,7 @@
 ```
 ...
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <title>Bootstrap 4 Example</title>
   <meta charset="utf-8">
