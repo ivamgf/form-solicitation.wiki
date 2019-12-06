@@ -6,9 +6,9 @@ Estou tentando passar valores através de duas variáveis no AJAX para um arquiv
 
     $("#botao").click(function(){
 
-        var url = "InserirEscolha.php";
+        var url = "InserirEscolha.php";`
 
-$.ajax({
+`$.ajax({
     var idUsuario = "5";
     var idEscolha = "1";
   type: 'post',
@@ -21,7 +21,7 @@ $.ajax({
         });
 
     });
-}); `
+});`
 
 `<?php
 $idUsuario = $_POST['idUsuario'];
