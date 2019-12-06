@@ -21,7 +21,7 @@ $.ajax({
         });
 
     });
-});`
+});
 
 `<?php
 $idUsuario = $_POST['idUsuario'];
