@@ -1,8 +1,8 @@
 # Welcome to the form-solicitation wiki!
 
-Information about Technologies, frameworks and library.
+Information about technologies, frameworks and library.
 
-### List:
+### technology list:
 
 1.PHP
 
