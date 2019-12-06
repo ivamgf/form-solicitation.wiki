@@ -25,7 +25,9 @@
   <p>This is some text.</p>
 </div>`
 
-<div id="blockForm1"></div>
+<div class="container">
+  <div id="blockForm1"></div>
+</div>
 
 </body>
 </html>
