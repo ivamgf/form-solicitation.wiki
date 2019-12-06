@@ -1,6 +1,8 @@
 # JS Render
 
 ## HTML file
+
+```
 ...
 <!DOCTYPE html>
 <html lang="en">
@@ -28,3 +30,4 @@
 </body>
 </html>
 ...
+```
