@@ -23,7 +23,7 @@ $.ajax({
     });
 });
 
-`<?php
+<?php
 $idUsuario = $_POST['idUsuario'];
 $idEscolha = $_POST['idEscolha'];
 
