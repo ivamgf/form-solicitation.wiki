@@ -2,6 +2,8 @@
 
 // Style CSS App
 
+```
+...
 .block1 {
   float: left;
   position: absolute;
@@ -12,3 +14,5 @@
   position: relative;
   display: none;
 }
+...
+```
