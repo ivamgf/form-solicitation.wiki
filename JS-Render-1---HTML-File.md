@@ -2,7 +2,7 @@
 
 ## HTML file
 
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <title>Bootstrap 4 Example</title>
@@ -26,4 +26,4 @@
 <div id="block1"></div>
 
 </body>
-</html>`
+</html>
