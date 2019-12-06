@@ -18,10 +18,10 @@
 </head>
 <body>
 
-<div class="container">
+`<div class="container">
   <h1>My First Bootstrap Page</h1>
   <p>This is some text.</p>
-</div>
+</div>`
 
 <div id="block1"></div>
 
