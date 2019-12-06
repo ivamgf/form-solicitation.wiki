@@ -2,13 +2,15 @@
 
 Estou tentando passar valores através de duas variáveis no AJAX para um arquivo PHP, porem não esta dando certo. se eu colocar data: { idUsuario: "5", idEscolha: "1", } da certo. O que esta errado?
 
-`$(document).ready(function(){
+```
+...
+$(document).ready(function(){
 
     $("#botao").click(function(){
 
         var url = "InserirEscolha.php";`
 
-`$.ajax({
+$.ajax({
     var idUsuario = "5";
     var idEscolha = "1";
   type: 'post',
@@ -21,9 +23,9 @@ Estou tentando passar valores através de duas variáveis no AJAX para um arquiv
         });
 
     });
-});`
+});
 
-`<?php
+<?php
 $idUsuario = $_POST['idUsuario'];
 $idEscolha = $_POST['idEscolha'];
 
@@ -36,4 +38,6 @@ $query = mysql_query("INSERT INTO usuario_escolha
 if ($query){
     header("Location: perfil.php?ID=$idUsuario");
 }
-?>`
+?>
+...
+```
