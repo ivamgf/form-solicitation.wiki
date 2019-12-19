@@ -1,5 +1,11 @@
 # JQuery Mask
 
+## CDN
+```
+<!-- Import JQuery Mask -->
+  <script type="text/javascript"src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+```
+## Code JQuery
 ```
 jQuery(function(){
     jQuery("#nascimento").mask("99/99/9999");
@@ -11,4 +17,14 @@ jQuery(function(){
     jQuery("#inscricao-estadual").mask("999.999.999.999");
 });
 
+```
+## Decimal Code
+```
+function decimalMask() {
+    $(document).ready(function(){
+        $("#qtdLoc2").mask("9.999.999,99", { reverse : true});
+    });
+}
+
+decimalMask();
 ```
