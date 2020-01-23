@@ -1,43 +1,33 @@
 # Handling Ajax and PHP Variables
 
-Estou tentando passar valores através de duas variáveis no AJAX para um arquivo PHP, porem não esta dando certo. se eu colocar data: { idUsuario: "5", idEscolha: "1", } da certo. O que esta errado?
-
 ```
 ...
-$(document).ready(function(){
-
-    $("#botao").click(function(){
-
-        var url = "InserirEscolha.php";`
-
-$.ajax({
-    var idUsuario = "5";
-    var idEscolha = "1";
-  type: 'post',
-  url: 'UpdateVisto.php',
-  data: { idUsuario: idUsuario, idEscolha: idEscolha, }
-});
-
-        $.post(url, function(result) {
-
-        });
-
+function transferVar1() {
+    var sl_radioRegin = protRegin;
+    $.ajax({
+        type: "POST",
+        url: "../classes/request.php",
+        data:{
+            sl_radioRegin: sl_radioRegin
+            },
+            success: function (result) {
+                $('#result').html(result);
+            },
+            error: function (result) {
+                $('#result').html(result);
+            }              
     });
-});
+}
 
 <?php
-$idUsuario = $_POST['idUsuario'];
-$idEscolha = $_POST['idEscolha'];
-
-include "config_sistema.php";
-
-$query = mysql_query("INSERT INTO usuario_escolha
-            (id_usuario, id_escolha)
-            VALUES('{idUsuario}','{$idEscolha}')");
-
-if ($query){
-    header("Location: perfil.php?ID=$idUsuario");
-}
+    // Form 1
+    $frm_radioRegin = $_POST['sl_radioRegin'];
+    if($frm_radioRegin == '') {
+        throw new Exception('Recebido valor em branco!');
+    } else {
+        echo "Regin: " . $frm_radioRegin; 
+    }
+    // Form 1
 ?>
 ...
 ```
