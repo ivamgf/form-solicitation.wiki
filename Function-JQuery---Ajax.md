@@ -8,6 +8,7 @@ $.ajax({
       data: nome:nome, //valores enviados ao script
       beforeSend: function(){
           //função chamada antes de realizar o ajax
+          $("#dados").html("Verificando...");
       },
       complete: function(){
           //função executada depois de terminar o ajax
