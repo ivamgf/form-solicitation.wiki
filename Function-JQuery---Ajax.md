@@ -14,6 +14,7 @@ $.ajax({
       },
       success: function(data, textStatus){
               //retorno dos dados
+              $("#dados").html(data, textStatus);
           },
       error: function(xhr,er){
               //tratamento de erro
