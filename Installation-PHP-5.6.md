@@ -43,7 +43,7 @@ sudo apt-get install nginx php5.6-common php5.6-cli php5.6-fpm
 Recomendo a utilização do ambiente com NGINX, por ter menos falhas e um desempenho muito melhor. Mas caso precise/deseje utilizar o Apache basta instalar com os comandos abaixo:
 
 ```
-apt-get install apache2 php5.6-common php5.6-cli php5.6 libapache2-mod-php5.6
+sudo apt-get install apache2 php5.6-common php5.6-cli php5.6 libapache2-mod-php5.6
 
 ```
 
